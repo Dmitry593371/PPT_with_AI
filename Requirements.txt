@@ -1,0 +1,9 @@
+streamlit
+google-genai
+python-pptx
+pypdf
+pandas
+openpyxl
+beautifulsoup4
+requests
+pydantic
