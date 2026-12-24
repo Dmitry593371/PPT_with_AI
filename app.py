@@ -135,7 +135,7 @@ with st.sidebar:
     )
     model_name = st.selectbox(
         "Модель",
-        ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-pro"],
+        ["gemini-3.5-flash"],
         index=0,
     )
     num_slides = st.slider("Количество контентных слайдов", min_value=3, max_value=15, value=6)
