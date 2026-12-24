@@ -4,6 +4,6 @@ python-pptx
 pypdf
 pandas
 openpyxl
-bs4
+beatifulsoup4
 requests
 pydantic
